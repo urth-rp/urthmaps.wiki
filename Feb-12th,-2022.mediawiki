@@ -20,3 +20,6 @@ Oilean<br>
 
 '''DENIED'''<br>
 Gymnasia (banned)<br>
+
+'''OTHER'''<br>
+Implemented new legend<br>
